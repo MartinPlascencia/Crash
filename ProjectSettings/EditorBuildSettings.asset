@@ -9,10 +9,16 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
+    path: Assets/Scenes/Map.unity
+    guid: a5c3c4a18204e48468e708a07fecaeaf
+  - enabled: 1
     path: Assets/Scenes/Game.unity
     guid: 22bf9865b3ff79642b480b4a4f82773d
   - enabled: 1
     path: Assets/Scenes/Lose.unity
     guid: 3bdf1ca4616e7a842bf3de9e0580048f
+  - enabled: 1
+    path: Assets/Scenes/BossLevel.unity
+    guid: 85d12a08b09e331498af83aafdeab521
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
