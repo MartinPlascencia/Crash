@@ -17,12 +17,15 @@ MonoBehaviour:
   deathParticles: {fileID: 229407689761326243, guid: 9cc62ebf6e9d42449b1154c693731a87, type: 3}
   stunParticles: {fileID: 4614062025919345740, guid: c329fb414a753cc4bbdf986bbcb40381, type: 3}
   maxHealth: 3
-  attackRange: 1
-  damageRange: 1.5
+  attackRange: 3.5
+  damageRange: 4
   moveSpeed: 5
+  attackTime: 1
+  stunTime: 3
   appearSound: dry_bowser_appear
   chaseSound: dry_bowser_chase
   attackSound: dry_bowser_attack
   damageSound: dry_bowser_hit
   deathSound: dry_bowser_die
   stunSound: dry_bowser_stun
+  stunProbability: 0.5
