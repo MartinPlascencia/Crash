@@ -15,6 +15,7 @@ TagManager:
   - LevelGem
   - Bullet
   - Boss
+  - Trampoline
   layers:
   - Default
   - TransparentFX
